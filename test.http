@@ -1,0 +1,13 @@
+@api = http://127.0.0.1:8000
+### listado
+GET {{api}}/api/productos  HTTP/1.1
+### post
+POST {{api}}/api/productos HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+
+    {
+        "nombre":"PRODUCTO DESDE API",
+        "precio": 99.99
+    }
+###ger
